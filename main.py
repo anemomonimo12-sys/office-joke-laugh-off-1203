@@ -9,7 +9,7 @@ The joke is written with no trailing newline so the file is exactly one line.
 import os
 import sys
 
-JOKE = "I told my manager the deadline was unrealistic, so he moved it to yesterday to prove me wrong."
+JOKE = "Our manager banned the word 'synergy' in meetings, so now we just stand there silently making jazz hands at each other."
 
 
 def main() -> None:
